@@ -1,0 +1,1 @@
+{ "name": "coedit", "version": "1.0.0", "description": "Shared text editing without a server in the middle: a sequence CRDT (RGA), a diff-to-ops helper and an offline sync simulator.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8794" }, "license": "MIT" }
